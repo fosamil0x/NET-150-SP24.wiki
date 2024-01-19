@@ -1,0 +1,1 @@
+This is my Tech Journal for my labs in this class
