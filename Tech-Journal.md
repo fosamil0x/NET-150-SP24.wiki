@@ -3,6 +3,8 @@ This is my Tech Journal for my labs in this class.
 Lab 2-1: Intro to Packet Tracer and Deploying/Pinging Devices
 
 **Things to consider** \
+_Summary_ \
+This lab involved simulating a network with switches and workstations in Packet Tracer. Knowing how to quickly set up a network in Packet Tracer seems like something that I will definitely need to know how to do in the future. That being said, I hope to work with this program more because it seems like a good tool for learning about networking. \
 _How do you deploy workstations and switches in Packet Tracer?_ \
 The bottom left box is how to navigate all of the things you may want to bring into your workstation. The top row of icons in that box is for categories, and the bottom row is all of the things in whatever category you choose. \
 _How do you connect these devices with cables?_ \
