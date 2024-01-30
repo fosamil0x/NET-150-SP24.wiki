@@ -18,7 +18,7 @@ I think this lab tied together some of the stuff that we have talked about so fa
  
 
 _**Lab 2-2: Observing LAN Activity with Wireshark**_ 
-**Summary** 
+_Summary_
 This lab involved using Wireshark to observe LAN traffic. With the instructions provided, I was able to find my Default Gateway’s IP address, the MAC address of my workstation, the MAC address of my Default Gateway Router Interface, and the IP address of a website. I’ve used Wireshark a few times before for other classes and I still have a hard time with it, but I imagine more practice with the program will help me make more sense of it. 
 _What is a MAC address? What are its components?_ 
 A MAC address is a unique 6 byte address that is assigned by the vendor of a device. The first 3 bytes are used to identify the vendor, while the last 3 bytes are to identify the Network Interface Controller. 
