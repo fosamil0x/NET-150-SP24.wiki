@@ -1,1 +1,7 @@
-hi
+*_Lab 3.2 - Exploring Broadcast Domains_*
+
+**Things to consider** 
+_Summary_
+This lab involved finding MAC addresses by pinging devices and using Wireshark to capture traffic. I was then able to analyze the traffic in Wireshark. A problem that I ran into with this lab was when I was asked to ping another person's VM. The reason this did not work was because, by default, the VMs we have set up do not allow pinging. This could be fixed by changing the settings in Windows Defender. 
+_ARP_
+ARP works by sending out a broadcast to all of the known IP addresses on your network. It says "Who has xxx.xxx.xxx.xxx? Tell yyy.yyy.yyy.yyy." Once xxx sees that yyy is trying to communicate, xxx responds with it MAC address. If you try to do this to a device outside of your network without your default gateway in your ARP cache, you will get the MAC address of your default gateway. This is because your router will not let a broadcast out of your LAN. 
