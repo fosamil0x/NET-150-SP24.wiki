@@ -1,4 +1,4 @@
-*_Lab 4.2 - Observing ARP in Packet Tracer_*
+*_Lab 4-1 - Observing ARP in Packet Tracer_*
 
 **Things to consider** 
 _Summary_
