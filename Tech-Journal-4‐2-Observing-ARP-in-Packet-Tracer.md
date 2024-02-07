@@ -1,1 +1,5 @@
-Lab 4‐2 - Observing ARP in Packet Tracer
+*_Lab 4.2 - Observing ARP in Packet Tracer_*
+
+**Things to consider** 
+_Summary_
+This lab involved setting up a network of 4 computers, a switch, and ethernet cables in order to better understand ARP traffic and MAC address tables. One thing from this lab that I am sure I will use again later was the save feature in Packet Tracer. Although there are several icons when you open Packet Tracer, save may be one of the most important ones in order to avoid setting up the same network over and over. Another important thing that I learned from this lab was how to see the MAC address table of a switch in Packet Tracer. This can be done by going to the CLI tab of a switch after clicking on it. From there, there are two things that you may have to do. If you are typing as "Switch>", simply type Enable. If you are typing as "Switch (config)#", type Exit. Either way, this will get you in Root mode. You can now type show mac-address-table to view the MAC address table of your switch. 
