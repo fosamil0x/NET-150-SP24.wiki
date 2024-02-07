@@ -1,0 +1,17 @@
+*_Lab 4-2 - Simple Routing Lab_*
+
+**Things to consider** 
+_Summary_
+This lab involved using a network in Packet Tracer to understand routing with a multilayer switch. One issue I had in this lab was pinging from one workstation to another. To fix this, I checked to make sure my IP addresses were correct and they were not. After changing them to be what they were supposed to, pinging worked correctly. 
+
+_How do you set the gateway address on a workstation in Packet Tracer?_
+Setting the Default Gateway on a Workstation in Packet Tracer can be done by clicking on the workstation that you want to set. From there, go to the Config menu, and under Global hit Settings. Then type in the Default Gateway that you'd like to use. For this lab, we used a static IPv4 address.
+
+_How do you set the IP and subnet mask on different interfaces of a multilayer switch?_
+To set the IP and Subnet mask on different interfaces of a multilayer switch in Packet Tracer, you first set the IP address, Subnet Mask, and Default Gateway of a workstation and connect it to the multilayer switch. Then, you click on the multilayer switch and navigate to the port that you want to configure. It should be noted that this port was already connected to a work station when I started this lab. Once you have selected the correct port, you put in the Default Gateway and subnet mask from the workstation that is connected to the port you are working with. 
+
+_How do you enter simulation mode in Packet Tracer?_
+Simulation mode can be done by hitting the Simulation button in the bottom right corner of Packet Tracer. This allows you to see a breakdown of the protocols (that you filter for) on your network. 
+
+_How do you set which types of packets you want to see in Simulation Mode?_
+Setting which types of packets you want to see in simulation mode can be done by hitting Edit Filters after you put Packet Tracer in simulation mode (see above). By default, all filters will be turned on. Hitting Show All/None will toggle all of the filters on or off. Hitting Edit Filters will allow you to specify which packets you are looking for. 
