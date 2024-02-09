@@ -1,0 +1,15 @@
+*_Lab 4-3 - Simple 2-Network Packet Tracer Lab_*
+
+**Things to consider** 
+_Summary_
+This lab involved a router and switches to connect end devices (a server and a laptop) from different networks in Packet Tracer. I was able to send pings between the laptop and the server, as well as examine an HTTP packet from when I connected to the server from the laptop. An issue that I ran into in this lab happened when I tried to ping the server from the laptop. The problem was that I forgot to put in the IP address of the laptop's default gateway on the interface that the switch was connected to for the router. After putting that information in, pings worked as normal. 
+
+_Document the use of Simulation Mode_
+Simulation Mode is an incredibly useful tool in Packet Tracer. Using it, I was able to see how packets are transported from device to device in a network. I had all of the filters turned on by default, so when I tried to connect to the server from the laptop, I could see TCP packets going from an end device to a switch, switch to router, router to another switch, and that switch to the server. I was also able to see packets of it going from the server to the laptop. After some time, I was able to capture an HTTP packet that showed the source/destination MAC, as well as the source/destination IP.
+
+_Document saving configurations on the router_
+Saving configurations on the router can be done by clicking on the router and navigating to the Physical tab. From there, hitting Save NVRAM will save the current configurations. This means that, as long as the devices stay connected, you can turn the router off and on and still have everything configured properly. 
+
+_Useful tricks/tips in Packet Tracer_
+I did not notice until this lab that you alter the amount of time that it takes for things to be connected in Packet Tracer. In Simulation Mode, there is a fast forward and a slow down button that can be used to change how long it takes for things to occur. This could be useful for making a process go quicker to save time, or to slow it down to analyze the step-by-step process of packets moving on a network. 
+Another thing worth noting is that router interfaces are turned off by default. This is important because it means that nothing will happen until you turn the interface(s) that you want to use on. 
