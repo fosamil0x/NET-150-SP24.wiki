@@ -20,3 +20,10 @@ Router#copy running-config startup-config
 Destination filename [startup-config]? _Hit enter_
 
 This completes setting up RIP version 2. 
+
+_Network Setup_
+<img width="995" alt="image" src="https://github.com/fosamil0x/NET-150-SP24/assets/156832539/da6f5b38-7869-4e8c-80f7-31c5d54a7410">
+
+***
+
+***
