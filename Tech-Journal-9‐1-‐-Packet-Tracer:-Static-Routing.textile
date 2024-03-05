@@ -1,0 +1,13 @@
+_Summarize_
+
+This lab involved downloading a packet tracer file that contained 3 networks. My task was to connect the three networks together using Static Routing, which is one of a few routing protocols. The main problem with static routing is when you try to connect more than a few routers together. Because of the manual process of configuring static routes, using static routing with multiple routers gets messy fast.
+
+_Configuring Static Routing_
+
+Configuring static routing can be done through the following process.
+
+Go to CLI, type "enable" and then "config terminal"
+
+R1(config)# ip route 192.168.30.0 255.255.255.0 10.10.20.2
+
+In this case, we are using a router called R1. ip route tells the router that you are going to statically route something. The 192.168.30.0 tells the router the network address that you want to route to. The 255.255.255.0 tells the router what the subnet mask is for the network address. The 10.10.20.2 is the IP address that you are using to send traffic to the specified network address. In the lab, this address was configured with the serial interface that was connected to the network that you are trying to configure static routing with. 
