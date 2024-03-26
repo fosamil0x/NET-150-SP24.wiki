@@ -1,0 +1,8 @@
+*Lab 9-2 - Packet Tracer Static Routing Part II*
+
+_Summary_
+This lab involved using routers, switches, and end devices. More specifically, it was about configuring static routes between routers. I was able to use a table to make 4 subnets and connect them in Packet Tracer.
+
+_How do we use static routes in Packet Tracer?_
+Before routing anything, we need to configure the IP addresses and subnets for devices that you plan on using. For the purposes of this lab, I made 4 subnets and added the first and last usable IP addresses from each subnet to end devices. Each subnet was put on its own switch, then one sales and one finance subnet were connected to Packet Tracer, as shown in the screenshot below. 
+<img width="795" alt="image" src="https://github.com/fosamil0x/NET-150-SP24/assets/156832539/2212f849-9a93-4efd-b277-a80c688e8b25">
