@@ -6,3 +6,18 @@ This lab involved using routers, switches, and end devices. More specifically, i
 _How do we use static routes in Packet Tracer?_
 Before routing anything, we need to configure the IP addresses and subnets for devices that you plan on using. For the purposes of this lab, I made 4 subnets and added the first and last usable IP addresses from each subnet to end devices. Each subnet was put on its own switch, then one sales and one finance subnet were connected to Packet Tracer, as shown in the screenshot below. 
 <img width="795" alt="image" src="https://github.com/fosamil0x/NET-150-SP24/assets/156832539/2212f849-9a93-4efd-b277-a80c688e8b25">
+
+From there, we are able to create static routes that connect everything together. Connect your routers together using a serial port. After configuring those ports, I used the following commands in the command line to configure static routes. 
+
+West:
+Router(config)#ip route 154.103.19.0 255.255.255.128 192.168.0.2
+Router(config)#ip route 154.103.19.128 255.255.255.128 192.168.0.2
+
+East:
+Router(config)#ip route 154.103.16.0 255.255.254.0 192.168.0.1
+Router(config)#ip route 154.103.18.0 255.255.254.0 192.168.0.1
+
+Overall, the syntax for configuring is "ip route [network address that you are connecting to] [subnet mask of that network address] [ip address of the serial port that you are sending traffic to that network address through]". 
+
+_Troubleshooting_
+It is important to note that you use network addresses when configuring static routes in the command line, NOT default gateways. Using a default gateway will give you an error, and make things not work. Be sure to use network addresses and not default gateways when configuring static routes. 
