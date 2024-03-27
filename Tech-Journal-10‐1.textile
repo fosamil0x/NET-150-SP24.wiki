@@ -1,0 +1,22 @@
+*Lab Journal 10-1 Packet Tracer - RIP Lab*
+
+_Summary_
+This lab involved downloading a Packet Tracer file and configuring RIP on 3 routers. In comparison to static routing, RIP is very easy to set up, even in the command line. RIP is also far more efficient than static routing, as it scales much better. 
+
+_Configuring RIP version 2_
+In the previous lab, I was able to get away with not using RIP version 2. This lab required me to change that, and I did so using the GUI on the first router and the command line on the second router. Setting up RIP version 2 can be done by going to the command line interface of a router and putting the following commands in this order:
+
+Router #configure terminal
+Router (config) #router rip
+Router (config-router) #version 2
+
+After entering version 2, you should have a line that just says “Router (config-router) #”. This means you have set RIP to version 2 correctly. It is important to note that this does nothing unless you save the configuration and restart the router. This can also be done from the GUI, but in the command line interface you can put in:
+
+Router (config-router) #end This will exit Router (config-router)
+Router#copy running-config startup-config
+Destination filename [startup-config]? Hit enter
+
+This completes setting up RIP version 2.
+
+_Troubleshooting_
+Thankfully, I did not have to troubleshoot anything during this lab. As long as you follow the steps for configuring RIPv2 and use the command line correctly, this lab should be pretty easy. Areas that may require troubleshooting would likely include syntax. Typing the wrong command or typing commands in the wrong order would be likely to cause issues. Be sure to use the correct syntax when inputting commands. 
