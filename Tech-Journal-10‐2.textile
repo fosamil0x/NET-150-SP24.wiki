@@ -1,0 +1,8 @@
+_Summary_
+This lab involved setting up RIP and static routes, as well as VLANs on a switch. The overall purpose of this lab was to show that certain protocols may not work together. 
+
+_Why this lab failed_
+RIP and static routing are both methods that routers can use to send packets from one router to another. The issue is that you cannot use RIP on one router and static routing on another. If you do this, packets are unable to get to the correct location(s). This means that I had to static route everything, despite configuring RIP on a few routers. 
+
+_Troubleshooting_
+As I mentioned, you cannot use RIP and static routing together. Because of this, I had to set static routes for everything in this lab. After successfully setting up static routes, I was able to complete the lab. 
