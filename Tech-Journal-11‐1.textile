@@ -1,0 +1,13 @@
+_Lab 11-1 VLANs in Packet Tracer Part 1_
+
+_Summary_
+This lab served as an introduction to VLANs in Packet Tracer. I was able to set up VLANs to use connect devices between switches. This prevented traffic from devices on different VLANs to communicate with each other. 
+
+_Creating VLANs in Packet Tracer_
+After clicking on a switch, you can go to the configure tab and click on VLAN Database. This is the GUI for adding VLANs on a switch in packet tracer. You are able to assign a number and a name for each number. You can then select which VLAN a specific port uses when you navigate to an interface. From there, select which VLAN you want to use on that interface. 
+
+_Access Ports in Packet Tracer_
+By default, the ethernet ports on a switch in Packet Tracer are access ports. This means that they can be used for connecting to end devices.
+
+_Trunk Ports in Packet Tracer_
+If you are using VLANs across switches, you will need to assign trunk ports on both of the switches that you are connecting. This can be done by navigating to the interface that you want to use as a trunk port on a switch. This can be done by clicking on the box that currently says "Access" and changing it to "Trunk".
