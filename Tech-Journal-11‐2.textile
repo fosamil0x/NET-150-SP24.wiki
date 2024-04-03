@@ -1,0 +1,15 @@
+Lab 11-2: VLANs in Packet Tracer Part 2
+
+_Summary_
+This lab involved using the packet tracer file from 11-1 and adding a router into the mix. This router allowed devices for different VLANs to ping each other.
+
+_Troubleshooting_
+After adding the same VLANs from the switch's database to the router's VLAN database, pinging will not immediately work. In order for this to work, you'll need to use the command line. I put in the following information in the command line interface of the router:
+
+config t
+interface FastEthernet0/0.10
+no encapsulation dot1Q 10 
+encapsulation dot1Q 10
+ip address 192.168.10.1 255.255.255.0
+
+After that, pinging worked!
