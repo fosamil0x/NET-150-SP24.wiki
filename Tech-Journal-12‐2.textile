@@ -1,0 +1,23 @@
+_Lab 12-2 - Building a WLAN in Packet Tracer_
+
+_Summary_
+This lab served as my first experience with wireless routers in Packet Tracer. I was able to set up a wireless router with security and use it to allow laptops to make wireless connections to the router. This wireless router was connected to another router, which was connected to a web server. By the end of this lab, the laptops were able to connect to the web server. 
+
+Configuring a Wireless Router in Packet Tracer
+Step 1: Configure the Internet connection type on the WR.
+●Click WR > GUI tab.
+●Set the Internet Connection type to Static IP.
+●Configure the Internet IP address according to the Addressing Table.
+
+Step 2: Configure the network setup.
+●Scroll down to Network Setup. For the Router IP option, set the IP address to the Wireless Router’s LAN address and the subnet mask
+●Enable the DHCP server.
+●Scroll to the bottom of the page and click Save Settings.
+
+Step 3: Configure wireless access and security.
+●At the top of the window, click Wireless. Set the Network Mode to Wireless-N Only and change the SSID to whatever you want to call your network.
+●Disable SSID Broadcast and click Save Settings.
+●Click the Wireless Security option.
+●Change the Security Mode from Disabled to WPA2 Personal.
+●Configure a passphrase.
+●Scroll to the bottom of the page and click Save Settings
