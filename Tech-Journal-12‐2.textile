@@ -22,7 +22,7 @@ Step 3: Configure wireless access and security.
 ●Configure a passphrase.
 ●Scroll to the bottom of the page and click Save Settings
 
-_Configuring a Wireless Client
+_Configuring a Wireless Client_
 Step 1: Configure Laptop1 for wireless connectivity.
 ●Click Laptop1 > Desktop > PC Wireless.
 ●Click the Profiles tab.
